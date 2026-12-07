@@ -1,0 +1,10 @@
+[config]
+
+name="BubblekinAccessibility"
+binary="BubblekinAccessibility.xcframework"
+initialization="init_bubblekin_accessibility"
+deinitialization="deinit_bubblekin_accessibility"
+
+[dependencies]
+
+system=["UIKit.framework"]

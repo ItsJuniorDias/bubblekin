@@ -1,0 +1,15 @@
+{
+  "mintSwirlSkin": {"Body": ["3B9C80", "A0E7B8", "F6A48D"], "Belly": "FFF0CD", "Inner Ear": "FFAD9E", "Star": "FCE18E"},
+  "roseQuartzSkin": {"Body": ["C45A87", "F8ADC7", "FF8984"], "Belly": "FFE7DB", "Inner Ear": "BD689E", "Star": "F8E5B0"},
+  "midnightSkin": {"Body": ["333D88", "798FDE", "C889DB"], "Belly": "C9E3FD", "Inner Ear": "AC92DB", "Star": "FFDC8D"},
+  "auroraSkin": {"Body": ["6854AC", "80DECC", "F7A1DA"], "Belly": "DCF9E2", "Inner Ear": "DDA8F0", "Star": "ADEBF7"},
+  "sailorCaptain": {"Body": ["426694", "85B9E0", "F6A9A0"], "Belly": "FBF0D8", "Inner Ear": "ECAAA0", "Star": "FBDC83"},
+  "desertFox": {"Body": ["A94F38", "F1A464", "F07461"], "Belly": "FFECC6", "Inner Ear": "FFD4A8", "Star": "FFE29A"},
+  "lanternWitch": {"Body": ["43366C", "A580C3", "F38BC0"], "Belly": "F2D2B9", "Inner Ear": "CB95CE", "Star": "FFCE79"},
+  "clockworkKnight": {"Body": ["415E66", "8ABABD", "D69E88"], "Belly": "F5DBA0", "Inner Ear": "D7A48A", "Star": "F8D78A"},
+  "jellyfishDiver": {"Body": ["3C83A9", "ABE4E9", "F2A6CD"], "Belly": "E6F3FC", "Inner Ear": "E9B0D9", "Star": "F4D6F1"},
+  "festivalLion": {"Body": ["B44D3D", "FF9A6D", "EF6262"], "Belly": "FFE2A4", "Inner Ear": "F9A486", "Star": "FFE484"},
+  "santaPaws": {"Body": ["B7636A", "F4B797", "F48079"], "Belly": "FFF1DA", "Inner Ear": "F9BCB0", "Star": "FFD57F"},
+  "hollyReindeer": {"Body": ["805443", "D9A273", "E48775"], "Belly": "F7D9A9", "Inner Ear": "F2B298", "Star": "FFE196"},
+  "snowflakeElf": {"Body": ["4A9483", "B0E2B6", "F2ADA1"], "Belly": "E7F4CB", "Inner Ear": "F5B8A4", "Star": "FFDF91"}
+}

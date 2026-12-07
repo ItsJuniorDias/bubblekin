@@ -1,0 +1,11 @@
+[config]
+
+name="BubblekinStoreKit"
+binary="BubblekinStoreKit.xcframework"
+initialization="init_bubblekin_storekit"
+deinitialization="deinit_bubblekin_storekit"
+
+[dependencies]
+
+system=["StoreKit.framework"]
+linker_flags=["-ObjC"]
